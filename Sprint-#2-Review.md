@@ -5,6 +5,11 @@
 * Everyone put in the effort to make sure they asked questions if they didn't understand something
 * People constantly worked throughout the sprint without waiting until the very last minute
 
+# What Went Wrong
+* We weren't able to marry what the two sub-teams did together like we wanted to
+* Issues with other team members were not vocally expressed to that member but to the team lead 
+* People are still having minor issues with their environments that make it difficult to get work done 
+
 # What Could Be Improved 
 * Could improve the way that tasks were divided between sub-teams
 * Android skills and taking the time to learn the tools a bit more
